@@ -24,7 +24,8 @@ excluded_extensions = set([
   ".pdf",
   ".svg",
   ".tar",
-  ".env"
+  ".env",
+  ".zip"
 ])
 
 def strip_trailing_whitespace(file: Path) -> None:
